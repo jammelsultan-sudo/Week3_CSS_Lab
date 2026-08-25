@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 3 CSS Lab</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Jammel's Creative Space</h1>
+        <p>Dance • Art • Music • Creativity</p>
+
+        <nav>
+            <ul>
+                <li><a href="#about me">About Me</a></li>
+                <li><a href="#dance">Dance</a></li>
+                <li><a href="#art">Art</a></li>
+                <li><a href="#music">Music</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hi! I'm Jammel, and welcome to my creative space. This website is a collection of some of the things 
+            I enjoy and the things that allow me to express myself. 
+            </p>I enjoy exploring different forms of creativity,
+                especially dancing, art, music, and technology.
+            </p>
+
+        </section>
+        <section id="dance">
+            <h2>Dance</h2>
+            <p>
+                Dancing is one of my hobbies. I enjoy expressing
+                myself through movement and music.
+                This is one of the ways I can be creative,
+                have fun, and express my personality.
+            </p>
+                <video width="500" controls>
+                <source src="vid.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+    </video>
+        </section>
+        
+
+         <section id="art">
+            <h2>Art</h2>
+            <p>
+                 Art is another way I express my creativity. I enjoy creating
+                 designs, exploring colors, and trying different styles.
+            </p>
+             <img src="img.jpg" alt="My artwork" width="400">
+        </section>
+
+        <section id="music">
+            <h2>Music</h2>
+            <p>
+            Music is important to me because I enjoy listening to songs and
+            expressing myself through singing and music.
+            </p>
+
+            <audio controls>
+                <source src="music.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+
+        </section>
+
+
+        <section id="Suggestions" class="box">
+            <h2>Suggestions</h2>
+
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; Creative Spaces</p>
+        <p>Fake it,'Til you make it.</p>
+    </footer>
+
+</body>
+</html>
